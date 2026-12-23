@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MiniBlog - Personal Blog Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="navbar">
+            <h2>✍ MiniBlog</h2>
+            <span>Your personal writing space</span>
+        </header>
+
+        <section class="hero">
+            <p class="tag">WRITE · SAVE · SHARE YOUR THOUGHTS</p>
+
+            <h1>Your ideas deserve<br>
+                <span>a place of their own.</span>
+            </h1>
+
+            <p>Create and manage your blog posts easily.</p>
+        </section>
+
+        <section class="editor">
+
+            <h2>Create a New Post</h2>
+
+            <form id="blog-form">
+
+                <label for="post-title">Post Title</label>
+
+                <input
+                    type="text"
+                    id="post-title"
+                    placeholder="Enter your blog title"
+                    maxlength="100"
+                    required>
+
+                <label for="post-content">Blog Content</label>
+
+                <textarea
+                    id="post-content"
+                    rows="5"
+                    maxlength="5000"
+                    placeholder="Write your thoughts here..."
+                    required></textarea>
+
+                <button type="submit" class="publish-btn">
+                    Publish Post +
+                </button>
+
+            </form>
+
+            <p id="feedback" role="status"></p>
+
+        </section>
+
+        <section class="blog-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="tag">YOUR COLLECTION</p>
+                    <h2>Published Posts</h2>
+                </div>
+
+                <span id="post-count">0 Posts</span>
+            </div>
+
+            <div id="post-list" aria-live="polite">
+
+                <p class="empty-message">
+                    No blog posts yet. Create your first post!
+                </p>
+
+            </div>
+
+        </section>
+
+    
+
+    </main>
+
+</body>
+</html>
